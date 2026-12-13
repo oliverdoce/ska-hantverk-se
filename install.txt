@@ -1,0 +1,28 @@
+npm uninstall react-day-picker
+
+npm install react-day-picker@latest
+
+npm install react@latest react-dom@latest
+
+npm run dev
+
+
+
+Firebase:
+
+firebase login --reauth
+
+firebase init
+
+npm run build
+
+firebase deploy
+
+Gmail
+skahantverk@gmail.com
+s54
+
+
+https://webmail.strato.com/appsuite/
+fredrik@skahantverk.se
+s54
